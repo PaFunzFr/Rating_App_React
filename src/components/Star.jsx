@@ -5,9 +5,9 @@ const Star = ({ star, rating, hover, color, ratingClick, hoverEnter }) => {
         <span
             className='star'
             style={{color: star <= (hover || rating) ? color : 'grey'}}
-            onClick={()=> ratingClick(star)}
-            onMouseEnter={()=> hoverEnter(star)}
-            onMouseLeave={()=> hoverEnter(0)}
+            onClick={() => ratingClick(star)}
+            onMouseEnter={() => hoverEnter(star)}
+            onMouseLeave={() => hoverEnter(0)}
         >
             ★
         </span>
