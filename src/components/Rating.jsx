@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Star from './star.jsx';
 import Modal from './modal.jsx';
+import Button from './button.jsx'
 
 const Rating = ({
     heading = "Rate your experience",
@@ -43,13 +44,15 @@ const Rating = ({
                 ))}
             </div>
             <p>{ rating > 0 && feedbackMessages[rating-1] }</p>
-            <button
+            {/* <button
                 className="submit-btn"
                 onClick={handleSubmit}
                 disabled={ rating === 0}
             >
                 Submit
-            </button>
+            </button> */}
+
+            <Button className="submit-btn" disabled={rating === 0} onClick={handleSubmit}>Submit</Button>
 
             {/* Modal */}
             <Modal isOpen={submitted} onClose={closeModal} rating={rating}/>
